@@ -1,0 +1,4 @@
+Welcome to the -Informatica-MDM-Training-in-Chennai wiki!
+IntelliMindz Informatica MDM Training in Chennai provides you with a thorough knowledge of Informatica MDM architecture, Informatica data director, data process flow, data management tools, workflows. In this Informatica MDM Course in Chennai, we also offer hands-on projects to hone your skills and help you to clear the global Informatica MDM certification exam.
+
+This [Informatica MDM](https://www.informatica.com/in/) course curriculum equips aspirants aiming for a lucrative profession as MDM developers or MDM administrators. Our course modules include entire Master Data Management characteristics, notions, methodologies, merging techniques, performance tuning, etc. IntelliMindz Informatica MDM course in Chennai will prepare you for an Informatica MDM profession. Enrol now in our Informatica MDM Training in Chennai and get certified.
